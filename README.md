@@ -7,8 +7,8 @@
 
 A machine learning web app that estimates a patient's probability of heart disease from 13 clinical measurements. It was built for **BDA700 Health Analytics, Project Milestone 2** and is deployed on Streamlit Community Cloud.
 
-**Live app:** https://bda700-heart-disease-classifier.streamlit.app
-**Authors:** Harleen Kaur, Mahdi Rasoulitilehnoei (Seneca Polytechnic)
+- **Live app:** https://bda700-heart-disease-classifier.streamlit.app
+- **Authors:** Harleen Kaur, Mahdi Rasoulitilehnoei (Seneca Polytechnic)
 
 ![The app's input form, with the model's test results in the sidebar](images/app_overview.png)
 
