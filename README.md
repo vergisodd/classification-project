@@ -5,7 +5,9 @@ Machine Learning Classification Application deployed using Streamlit Community C
 **BDA700 Health Analytics, Project Milestone 2**
 Group members: Harleen Kaur, Mahdi Rasoulitilehnoei
 
-**Live app:** https://YOUR-APP-NAME.streamlit.app *(replace with your Streamlit Community Cloud URL after deploying)*
+**Live app:** https://bda700-heart-disease-classifier.streamlit.app
+
+**GitHub repository:** https://github.com/vergisodd/classification-project
 
 The app predicts whether a patient has heart disease from 13 clinical measurements. It uses a logistic regression model trained on the UCI Heart Disease dataset (Cleveland cohort). The user fills in a form, presses **Predict**, and gets:
 
